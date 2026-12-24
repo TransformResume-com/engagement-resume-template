@@ -10,6 +10,14 @@
 
 A one-page A4 resume for management consultants and engagement managers, written in the concise Singapore style. A solid rosewood band holds the name and title, and every role carries an engagement line with the client sector, team size and result. Clean sans headings over a book serif body, no photo, and it reads clearly in black and white.
 
+## Who this is for
+
+A one-page A4 resume for management consultants and engagement managers, written in the concise Singapore style.
+
+## Keywords
+
+Engagement resume template, Engagement resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
